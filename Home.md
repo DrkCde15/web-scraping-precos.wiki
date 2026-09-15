@@ -26,7 +26,7 @@ O **Web Scraping Preços** coleta dados de produtos de sites de e-commerce usand
 ```bash
 # Clonar
 git clone https://github.com/DrkCde15/web-scraping-precos.git
-cd 01-web-scraping-precos
+cd web-scraping-precos
 
 # Criar ambiente virtual
 python -m venv .venv
